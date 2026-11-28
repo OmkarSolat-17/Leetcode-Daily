@@ -25,6 +25,8 @@ LeetCode-Daily/
 │   ├── 0283_move_zeroes.py
 │   ├── 0485_max_consecutive_ones.py
 │   └── ...
+├── Math/
+│   └── 0009_palindrome_number.py
 ├── Strings/
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
 │   ├── 0125_valid_palindrome.py
@@ -66,10 +68,10 @@ Last updated: 2026-11-24
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   14   |
+|    Easy    |   15   |
 |   Medium   |   0    |
 |    Hard    |   0    |
-| **Total**  | **14** |
+| **Total**  | **15** |
 
 ### Topic Coverage
 
@@ -77,6 +79,7 @@ Last updated: 2026-11-24
 | ------------------- | :----: | ----------- |
 | Arrays              |   9    | In progress |
 | Strings             |   5    | In progress |
+| Math                |   1    | In progress |
 | Hashing             |   0    | Planned     |
 | Two Pointers        |   5    | In progress |
 | Sliding Window      |   0    | Planned     |
@@ -89,7 +92,7 @@ Last updated: 2026-11-24
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays and Strings count files by folder; Two Pointers counts solutions using that primary pattern and overlaps with those folder counts. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, and Math count files by folder; Two Pointers counts solutions using that primary pattern and overlaps with those folder counts. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
