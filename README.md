@@ -64,7 +64,7 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-11-24
+Last updated: 2026-11-28
 
 | Difficulty | Solved |
 | :--------: | :----: |
