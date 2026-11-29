@@ -20,6 +20,7 @@ LeetCode-Daily/
 │   ├── 0027_remove_element.py
 │   ├── 0066_plus_one.py
 │   ├── 0121_best_time_to_buy_and_sell_stock.py
+│   ├── 0167_two_sum_ii_input_array_is_sorted.py
 │   ├── 0169_majority_element.py
 │   ├── 0217_contains_duplicate.py
 │   ├── 0283_move_zeroes.py
@@ -64,24 +65,24 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-11-28
+Last updated: 2026-11-24
 
 | Difficulty | Solved |
 | :--------: | :----: |
 |    Easy    |   15   |
-|   Medium   |   0    |
+|   Medium   |   1    |
 |    Hard    |   0    |
-| **Total**  | **15** |
+| **Total**  | **16** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   9    | In progress |
+| Arrays              |   10   | In progress |
 | Strings             |   5    | In progress |
 | Math                |   1    | In progress |
 | Hashing             |   0    | Planned     |
-| Two Pointers        |   5    | In progress |
+| Two Pointers        |   6    | In progress |
 | Sliding Window      |   0    | Planned     |
 | Binary Search       |   0    | Planned     |
 | Stack and Queue     |   0    | Planned     |
