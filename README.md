@@ -19,6 +19,8 @@ LeetCode-Daily/
 │   ├── 0026_remove_duplicates_from_sorted_array.py
 │   ├── 0027_remove_element.py
 │   ├── 0066_plus_one.py
+│   ├── 0075_sort_colors.py
+│   ├── 0088_merge_sorted_array.py
 │   ├── 0121_best_time_to_buy_and_sell_stock.py
 │   ├── 0167_two_sum_ii_input_array_is_sorted.py
 │   ├── 0169_majority_element.py
@@ -65,24 +67,24 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   15   |
-|   Medium   |   1    |
+|    Easy    |   16   |
+|   Medium   |   2    |
 |    Hard    |   0    |
-| **Total**  | **16** |
+| **Total**  | **18** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   10   | In progress |
+| Arrays              |   12   | In progress |
 | Strings             |   5    | In progress |
 | Math                |   1    | In progress |
 | Hashing             |   0    | Planned     |
-| Two Pointers        |   6    | In progress |
+| Two Pointers        |   8    | In progress |
 | Sliding Window      |   0    | Planned     |
 | Binary Search       |   0    | Planned     |
 | Stack and Queue     |   0    | Planned     |
