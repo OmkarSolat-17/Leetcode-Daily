@@ -27,6 +27,7 @@ LeetCode-Daily/
 │   ├── 0169_majority_element.py
 │   ├── 0217_contains_duplicate.py
 │   ├── 0283_move_zeroes.py
+│   ├── 0349_intersection_of_two_arrays.py
 │   ├── 0485_max_consecutive_ones.py
 │   ├── 0643_maximum_average_subarray_i.py
 │   ├── 0704_binary_search.py
@@ -34,6 +35,8 @@ LeetCode-Daily/
 ├── Math/
 │   └── 0009_palindrome_number.py
 ├── Strings/
+│   ├── 0013_roman_to_integer.py
+│   ├── 0014_longest_common_prefix.py
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
 │   ├── 0125_valid_palindrome.py
 │   ├── 0242_valid_anagram.py
@@ -70,23 +73,23 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-01
+Last updated: 2026-11-24
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   19   |
+|    Easy    |   22   |
 |   Medium   |   2    |
 |    Hard    |   0    |
-| **Total**  | **21** |
+| **Total**  | **24** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   15   | In progress |
-| Strings             |   5    | In progress |
+| Arrays              |   16   | In progress |
+| Strings             |   7    | In progress |
 | Math                |   1    | In progress |
-| Hashing             |   0    | Planned     |
+| Hashing             |   1    | In progress |
 | Two Pointers        |   8    | In progress |
 | Sliding Window      |   1    | In progress |
 | Binary Search       |   2    | In progress |
@@ -98,7 +101,7 @@ Last updated: 2026-12-01
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, and Math count files by folder; Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with those folder counts. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, and Math count files by folder; Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with those folder counts. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
