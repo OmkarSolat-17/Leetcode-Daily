@@ -23,6 +23,7 @@ LeetCode-Daily/
 │   ├── 0075_sort_colors.py
 │   ├── 0088_merge_sorted_array.py
 │   ├── 0121_best_time_to_buy_and_sell_stock.py
+│   ├── 0136_single_number.py
 │   ├── 0167_two_sum_ii_input_array_is_sorted.py
 │   ├── 0169_majority_element.py
 │   ├── 0217_contains_duplicate.py
@@ -73,20 +74,20 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   22   |
+|    Easy    |   23   |
 |   Medium   |   2    |
 |    Hard    |   0    |
-| **Total**  | **24** |
+| **Total**  | **25** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   16   | In progress |
+| Arrays              |   17   | In progress |
 | Strings             |   7    | In progress |
 | Math                |   1    | In progress |
 | Hashing             |   1    | In progress |
