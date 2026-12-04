@@ -43,6 +43,7 @@ LeetCode-Daily/
 │   ├── 0242_valid_anagram.py
 │   ├── 0344_reverse_string.py
 │   ├── 2124_check_if_all_as_appears_before_all_bs.py
+│   ├── 3884_first_matching_character_from_both_ends.py
 │   └── ...
 └── README.md
 ```
@@ -61,7 +62,6 @@ Every file follows the same layout:
 # Pattern: Hash Map (complement lookup)
 # Time: O(n)
 # Space: O(n)
-# Runtime: Xms (Beats XX%) | Memory: XMB (Beats XX%)   ← only if beats 80%+
 
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
@@ -74,24 +74,24 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   23   |
+|    Easy    |   24   |
 |   Medium   |   2    |
 |    Hard    |   0    |
-| **Total**  | **25** |
+| **Total**  | **26** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   17   | In progress |
-| Strings             |   7    | In progress |
+| Strings             |   8    | In progress |
 | Math                |   1    | In progress |
 | Hashing             |   1    | In progress |
-| Two Pointers        |   8    | In progress |
+| Two Pointers        |   9    | In progress |
 | Sliding Window      |   1    | In progress |
 | Binary Search       |   2    | In progress |
 | Stack and Queue     |   0    | Planned     |
