@@ -29,9 +29,12 @@ LeetCode-Daily/
 │   ├── 0217_contains_duplicate.py
 │   ├── 0283_move_zeroes.py
 │   ├── 0349_intersection_of_two_arrays.py
+│   ├── 0350_intersection_of_two_arrays_ii.py
 │   ├── 0485_max_consecutive_ones.py
 │   ├── 0643_maximum_average_subarray_i.py
 │   ├── 0704_binary_search.py
+│   ├── 0724_find_pivot_index.py
+│   ├── 1480_running_sum_of_1d_array.py
 │   └── ...
 ├── Math/
 │   └── 0009_palindrome_number.py
@@ -39,6 +42,7 @@ LeetCode-Daily/
 │   ├── 0013_roman_to_integer.py
 │   ├── 0014_longest_common_prefix.py
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
+│   ├── 0049_group_anagrams.py
 │   ├── 0125_valid_palindrome.py
 │   ├── 0242_valid_anagram.py
 │   ├── 0344_reverse_string.py
@@ -74,23 +78,23 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   24   |
-|   Medium   |   2    |
+|    Easy    |   27   |
+|   Medium   |   3    |
 |    Hard    |   0    |
-| **Total**  | **26** |
+| **Total**  | **30** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   17   | In progress |
-| Strings             |   8    | In progress |
+| Arrays              |   20   | In progress |
+| Strings             |   9    | In progress |
 | Math                |   1    | In progress |
-| Hashing             |   1    | In progress |
+| Hashing             |   3    | In progress |
 | Two Pointers        |   9    | In progress |
 | Sliding Window      |   1    | In progress |
 | Binary Search       |   2    | In progress |
