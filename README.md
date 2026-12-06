@@ -46,6 +46,7 @@ LeetCode-Daily/
 │   ├── 0125_valid_palindrome.py
 │   ├── 0242_valid_anagram.py
 │   ├── 0344_reverse_string.py
+│   ├── 0392_is_subsequence.py
 │   ├── 2124_check_if_all_as_appears_before_all_bs.py
 │   ├── 3884_first_matching_character_from_both_ends.py
 │   └── ...
@@ -78,24 +79,24 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   27   |
+|    Easy    |   28   |
 |   Medium   |   3    |
 |    Hard    |   0    |
-| **Total**  | **30** |
+| **Total**  | **31** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   20   | In progress |
-| Strings             |   9    | In progress |
+| Strings             |   10   | In progress |
 | Math                |   1    | In progress |
 | Hashing             |   3    | In progress |
-| Two Pointers        |   9    | In progress |
+| Two Pointers        |   10   | In progress |
 | Sliding Window      |   1    | In progress |
 | Binary Search       |   2    | In progress |
 | Stack and Queue     |   0    | Planned     |
