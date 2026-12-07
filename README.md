@@ -16,6 +16,7 @@ This repository tracks my daily DSA practice on LeetCode. Each problem is saved 
 LeetCode-Daily/
 ├── Arrays/
 │   ├── 0001_two_sum.py
+│   ├── 0011_container_with_most_water.py
 │   ├── 0026_remove_duplicates_from_sorted_array.py
 │   ├── 0027_remove_element.py
 │   ├── 0035_search_insert_position.py
@@ -38,6 +39,10 @@ LeetCode-Daily/
 │   └── ...
 ├── Math/
 │   └── 0009_palindrome_number.py
+├── Stack/
+│   ├── 0020_valid_parentheses.py
+│   ├── 0682_baseball_game.py
+│   └── 1047_remove_all_adjacent_duplicates_in_string.py
 ├── Strings/
 │   ├── 0013_roman_to_integer.py
 │   ├── 0014_longest_common_prefix.py
@@ -79,27 +84,28 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   28   |
-|   Medium   |   3    |
+|    Easy    |   31   |
+|   Medium   |   4    |
 |    Hard    |   0    |
-| **Total**  | **31** |
+| **Total**  | **35** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   20   | In progress |
+| Arrays              |   21   | In progress |
 | Strings             |   10   | In progress |
 | Math                |   1    | In progress |
+| Stack               |   3    | In progress |
 | Hashing             |   3    | In progress |
-| Two Pointers        |   10   | In progress |
+| Two Pointers        |   11   | In progress |
 | Sliding Window      |   1    | In progress |
 | Binary Search       |   2    | In progress |
-| Stack and Queue     |   0    | Planned     |
+| Queue               |   0    | Planned     |
 | Linked Lists        |   0    | Planned     |
 | Trees               |   0    | Planned     |
 | Graphs              |   0    | Planned     |
@@ -107,7 +113,7 @@ Last updated: 2026-12-06
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, and Math count files by folder; Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with those folder counts. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, and Stack count files by folder (35 files total). Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
