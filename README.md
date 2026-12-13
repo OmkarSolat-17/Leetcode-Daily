@@ -61,6 +61,7 @@ LeetCode-Daily/
 │   ├── 0344_reverse_string.py
 │   ├── 0387_first_unique_character_in_a_string.py
 │   ├── 0392_is_subsequence.py
+│   ├── 1844_replace_all_digits_with_characters.py
 │   ├── 2124_check_if_all_as_appears_before_all_bs.py
 │   ├── 3884_first_matching_character_from_both_ends.py
 │   └── ...
@@ -93,21 +94,21 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   36   |
+|    Easy    |   37   |
 |   Medium   |   7    |
 |    Hard    |   0    |
-| **Total**  | **43** |
+| **Total**  | **44** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   25   | In progress |
-| Strings             |   11   | In progress |
+| Strings             |   12   | In progress |
 | Math                |   3    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   5    | In progress |
@@ -122,7 +123,7 @@ Last updated: 2026-12-12
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (43 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (44 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
