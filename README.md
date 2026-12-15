@@ -31,6 +31,7 @@ LeetCode-Daily/
 │   ├── 0167_two_sum_ii_input_array_is_sorted.py
 │   ├── 0169_majority_element.py
 │   ├── 0217_contains_duplicate.py
+│   ├── 0238_product_of_array_except_self.py
 │   ├── 0268_missing_number.py
 │   ├── 0283_move_zeroes.py
 │   ├── 0349_intersection_of_two_arrays.py
@@ -46,7 +47,8 @@ LeetCode-Daily/
 ├── Math/
 │   ├── 0009_palindrome_number.py
 │   ├── 0069_sqrtx.py
-│   └── 0367_valid_perfect_square.py
+│   ├── 0367_valid_perfect_square.py
+│   └── 2485_find_the_pivot_integer.py
 ├── Stack/
 │   ├── 0020_valid_parentheses.py
 │   ├── 0682_baseball_game.py
@@ -94,22 +96,22 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-13
+Last updated: 2026-12-15
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   37   |
-|   Medium   |   7    |
+|    Easy    |   38   |
+|   Medium   |   8    |
 |    Hard    |   0    |
-| **Total**  | **44** |
+| **Total**  | **46** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   25   | In progress |
+| Arrays              |   26   | In progress |
 | Strings             |   12   | In progress |
-| Math                |   3    | In progress |
+| Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   5    | In progress |
 | Two Pointers        |   11   | In progress |
@@ -123,7 +125,7 @@ Last updated: 2026-12-13
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (44 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (46 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
