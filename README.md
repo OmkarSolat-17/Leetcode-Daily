@@ -59,6 +59,7 @@ LeetCode-Daily/
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
 │   ├── 0049_group_anagrams.py
 │   ├── 0125_valid_palindrome.py
+│   ├── 0205_isomorphic_strings.py
 │   ├── 0242_valid_anagram.py
 │   ├── 0344_reverse_string.py
 │   ├── 0387_first_unique_character_in_a_string.py
@@ -96,24 +97,24 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   38   |
+|    Easy    |   39   |
 |   Medium   |   8    |
 |    Hard    |   0    |
-| **Total**  | **46** |
+| **Total**  | **47** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   26   | In progress |
-| Strings             |   12   | In progress |
+| Strings             |   13   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
-| Hashing             |   5    | In progress |
+| Hashing             |   6    | In progress |
 | Two Pointers        |   11   | In progress |
 | Sliding Window      |   1    | In progress |
 | Binary Search       |   7    | In progress |
@@ -125,7 +126,7 @@ Last updated: 2026-12-15
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (46 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (47 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
