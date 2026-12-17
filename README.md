@@ -30,6 +30,7 @@ LeetCode-Daily/
 │   ├── 0153_find_minimum_in_rotated_sorted_array.py
 │   ├── 0167_two_sum_ii_input_array_is_sorted.py
 │   ├── 0169_majority_element.py
+│   ├── 0209_minimum_size_subarray_sum.py
 │   ├── 0217_contains_duplicate.py
 │   ├── 0238_product_of_array_except_self.py
 │   ├── 0268_missing_number.py
@@ -40,6 +41,7 @@ LeetCode-Daily/
 │   ├── 0643_maximum_average_subarray_i.py
 │   ├── 0704_binary_search.py
 │   ├── 0724_find_pivot_index.py
+│   ├── 1343_number_of_sub_arrays_of_size_k_and_average_greater_than_or_equal_to_threshold.py
 │   ├── 1480_running_sum_of_1d_array.py
 │   └── ...
 ├── BinarySearch/
@@ -54,6 +56,7 @@ LeetCode-Daily/
 │   ├── 0682_baseball_game.py
 │   └── 1047_remove_all_adjacent_duplicates_in_string.py
 ├── Strings/
+│   ├── 0003_longest_substring_without_repeating_characters.py
 │   ├── 0013_roman_to_integer.py
 │   ├── 0014_longest_common_prefix.py
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
@@ -97,26 +100,26 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 | Difficulty | Solved |
 | :--------: | :----: |
 |    Easy    |   39   |
-|   Medium   |   8    |
+|   Medium   |   11   |
 |    Hard    |   0    |
-| **Total**  | **47** |
+| **Total**  | **50** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   26   | In progress |
-| Strings             |   13   | In progress |
+| Arrays              |   28   | In progress |
+| Strings             |   14   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   6    | In progress |
 | Two Pointers        |   11   | In progress |
-| Sliding Window      |   1    | In progress |
+| Sliding Window      |   4    | In progress |
 | Binary Search       |   7    | In progress |
 | Queue               |   0    | Planned     |
 | Linked Lists        |   0    | Planned     |
@@ -126,7 +129,7 @@ Last updated: 2026-12-16
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (47 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (50 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
