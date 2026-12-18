@@ -68,6 +68,7 @@ LeetCode-Daily/
 │   ├── 0387_first_unique_character_in_a_string.py
 │   ├── 0392_is_subsequence.py
 │   ├── 1844_replace_all_digits_with_characters.py
+│   ├── 1876_substrings_of_size_three_with_distinct_characters.py
 │   ├── 2124_check_if_all_as_appears_before_all_bs.py
 │   ├── 3884_first_matching_character_from_both_ends.py
 │   └── ...
@@ -100,26 +101,26 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   39   |
+|    Easy    |   40   |
 |   Medium   |   11   |
 |    Hard    |   0    |
-| **Total**  | **50** |
+| **Total**  | **51** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   28   | In progress |
-| Strings             |   14   | In progress |
+| Strings             |   15   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   6    | In progress |
 | Two Pointers        |   11   | In progress |
-| Sliding Window      |   4    | In progress |
+| Sliding Window      |   5    | In progress |
 | Binary Search       |   7    | In progress |
 | Queue               |   0    | Planned     |
 | Linked Lists        |   0    | Planned     |
@@ -129,7 +130,7 @@ Last updated: 2026-12-17
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (50 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (51 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
