@@ -69,6 +69,7 @@ LeetCode-Daily/
 │   ├── 0392_is_subsequence.py
 │   ├── 1844_replace_all_digits_with_characters.py
 │   ├── 1876_substrings_of_size_three_with_distinct_characters.py
+│   ├── 1961_check_if_string_is_a_prefix_of_array.py
 │   ├── 2124_check_if_all_as_appears_before_all_bs.py
 │   ├── 3884_first_matching_character_from_both_ends.py
 │   └── ...
@@ -101,21 +102,21 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   40   |
+|    Easy    |   41   |
 |   Medium   |   11   |
 |    Hard    |   0    |
-| **Total**  | **51** |
+| **Total**  | **52** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   28   | In progress |
-| Strings             |   15   | In progress |
+| Strings             |   16   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   6    | In progress |
@@ -130,7 +131,7 @@ Last updated: 2026-12-18
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (51 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (52 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
