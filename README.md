@@ -41,6 +41,7 @@ LeetCode-Daily/
 │   ├── 0643_maximum_average_subarray_i.py
 │   ├── 0704_binary_search.py
 │   ├── 0724_find_pivot_index.py
+│   ├── 1004_max_consecutive_ones_iii.py
 │   ├── 1343_number_of_sub_arrays_of_size_k_and_average_greater_than_or_equal_to_threshold.py
 │   ├── 1480_running_sum_of_1d_array.py
 │   └── ...
@@ -67,6 +68,7 @@ LeetCode-Daily/
 │   ├── 0344_reverse_string.py
 │   ├── 0387_first_unique_character_in_a_string.py
 │   ├── 0392_is_subsequence.py
+│   ├── 0424_longest_repeating_character_replacement.py
 │   ├── 1844_replace_all_digits_with_characters.py
 │   ├── 1876_substrings_of_size_three_with_distinct_characters.py
 │   ├── 1961_check_if_string_is_a_prefix_of_array.py
@@ -102,26 +104,26 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 | Difficulty | Solved |
 | :--------: | :----: |
 |    Easy    |   41   |
-|   Medium   |   11   |
+|   Medium   |   13   |
 |    Hard    |   0    |
-| **Total**  | **52** |
+| **Total**  | **54** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   28   | In progress |
-| Strings             |   16   | In progress |
+| Arrays              |   29   | In progress |
+| Strings             |   17   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   6    | In progress |
 | Two Pointers        |   11   | In progress |
-| Sliding Window      |   5    | In progress |
+| Sliding Window      |   7    | In progress |
 | Binary Search       |   7    | In progress |
 | Queue               |   0    | Planned     |
 | Linked Lists        |   0    | Planned     |
@@ -131,7 +133,7 @@ Last updated: 2026-12-19
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (52 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (54 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
