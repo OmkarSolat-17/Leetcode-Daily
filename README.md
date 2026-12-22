@@ -63,6 +63,7 @@ LeetCode-Daily/
 │   ├── 0014_longest_common_prefix.py
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
 │   ├── 0049_group_anagrams.py
+│   ├── 0076_minimum_window_substring.py
 │   ├── 0125_valid_palindrome.py
 │   ├── 0205_isomorphic_strings.py
 │   ├── 0242_valid_anagram.py
@@ -105,26 +106,26 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 | Difficulty | Solved |
 | :--------: | :----: |
 |    Easy    |   41   |
 |   Medium   |   14   |
-|    Hard    |   0    |
-| **Total**  | **55** |
+|    Hard    |   1    |
+| **Total**  | **56** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
 | Arrays              |   30   | In progress |
-| Strings             |   17   | In progress |
+| Strings             |   18   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   6    | In progress |
 | Two Pointers        |   11   | In progress |
-| Sliding Window      |   8    | In progress |
+| Sliding Window      |   9    | In progress |
 | Binary Search       |   7    | In progress |
 | Queue               |   0    | Planned     |
 | Linked Lists        |   0    | Planned     |
@@ -134,7 +135,7 @@ Last updated: 2026-12-21
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (55 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (56 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
