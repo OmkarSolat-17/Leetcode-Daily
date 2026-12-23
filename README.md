@@ -35,9 +35,11 @@ LeetCode-Daily/
 │   ├── 0238_product_of_array_except_self.py
 │   ├── 0268_missing_number.py
 │   ├── 0283_move_zeroes.py
+│   ├── 0303_range_sum_query_immutable.py
 │   ├── 0349_intersection_of_two_arrays.py
 │   ├── 0350_intersection_of_two_arrays_ii.py
 │   ├── 0485_max_consecutive_ones.py
+│   ├── 0560_subarray_sum_equals_k.py
 │   ├── 0643_maximum_average_subarray_i.py
 │   ├── 0704_binary_search.py
 │   ├── 0724_find_pivot_index.py
@@ -106,20 +108,20 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   41   |
-|   Medium   |   14   |
+|    Easy    |   42   |
+|   Medium   |   15   |
 |    Hard    |   1    |
-| **Total**  | **56** |
+| **Total**  | **58** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   30   | In progress |
+| Arrays              |   32   | In progress |
 | Strings             |   18   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
@@ -135,7 +137,7 @@ Last updated: 2026-12-22
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (56 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (58 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 ## Workflow
 
