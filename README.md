@@ -39,6 +39,7 @@ LeetCode-Daily/
 │   ├── 0349_intersection_of_two_arrays.py
 │   ├── 0350_intersection_of_two_arrays_ii.py
 │   ├── 0485_max_consecutive_ones.py
+│   ├── 0525_contiguous_array.py
 │   ├── 0560_subarray_sum_equals_k.py
 │   ├── 0643_maximum_average_subarray_i.py
 │   ├── 0704_binary_search.py
@@ -108,27 +109,27 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 | Difficulty | Solved |
 | :--------: | :----: |
 |    Easy    |   42   |
-|   Medium   |   15   |
+|   Medium   |   16   |
 |    Hard    |   1    |
-| **Total**  | **58** |
+| **Total**  | **59** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   32   | In progress |
+| Arrays              |   33   | In progress |
 | Strings             |   18   | In progress |
 | Math                |   4    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   6    | In progress |
 | Two Pointers        |   11   | In progress |
 | Sliding Window      |   9    | In progress |
-| Prefix Sum          |   4    | In progress |
+| Prefix Sum          |   5    | In progress |
 | Binary Search       |   7    | In progress |
 | Queue               |   0    | Planned     |
 | Linked Lists        |   0    | Planned     |
@@ -138,9 +139,9 @@ Last updated: 2026-12-23
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (58 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (59 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
-Prefix Sum tracks explicit running-sum solutions: 303, 560, 724, and 1480. Prefix/suffix products (238) and the mathematical identity solution (2485) are excluded.
+Prefix Sum tracks explicit running-sum solutions: 303, 525, 560, 724, and 1480. Prefix/suffix products (238) and the mathematical identity solution (2485) are excluded.
 
 ## Workflow
 
