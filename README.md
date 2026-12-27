@@ -57,7 +57,8 @@ LeetCode-Daily/
 │   ├── 0009_palindrome_number.py
 │   ├── 0069_sqrtx.py
 │   ├── 0367_valid_perfect_square.py
-│   └── 2485_find_the_pivot_integer.py
+│   ├── 2485_find_the_pivot_integer.py
+│   └── 3894_traffic_signal_color.py
 ├── Stack/
 │   ├── 0020_valid_parentheses.py
 │   ├── 0682_baseball_game.py
@@ -111,14 +112,14 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   44   |
+|    Easy    |   45   |
 |   Medium   |   16   |
 |    Hard    |   1    |
-| **Total**  | **61** |
+| **Total**  | **62** |
 
 ### Topic Coverage
 
@@ -126,7 +127,7 @@ Last updated: 2026-12-26
 | ------------------- | :----: | ----------- |
 | Arrays              |   35   | In progress |
 | Strings             |   18   | In progress |
-| Math                |   4    | In progress |
+| Math                |   5    | In progress |
 | Stack               |   3    | In progress |
 | Hashing             |   7    | In progress |
 | Two Pointers        |   11   | In progress |
@@ -141,7 +142,7 @@ Last updated: 2026-12-26
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (61 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (62 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 Prefix Sum tracks explicit running-sum solutions: 303, 525, 560, 724, 1480, and 1732. Prefix/suffix products (238) and the mathematical identity solution (2485) are excluded.
 
