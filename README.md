@@ -51,6 +51,7 @@ LeetCode-Daily/
 │   ├── 1343_number_of_sub_arrays_of_size_k_and_average_greater_than_or_equal_to_threshold.py
 │   ├── 1480_running_sum_of_1d_array.py
 │   ├── 1732_find_the_highest_altitude.py
+│   ├── 2053_kth_distinct_string_in_an_array.py
 │   ├── 3842_toggle_light_bulbs.py
 │   └── ...
 ├── BinarySearch/
@@ -71,11 +72,13 @@ LeetCode-Daily/
 │   ├── 0014_longest_common_prefix.py
 │   ├── 0028_find_the_index_of_the_first_occurrence_in_a_string.py
 │   ├── 0049_group_anagrams.py
+│   ├── 0058_length_of_last_word.py
 │   ├── 0076_minimum_window_substring.py
 │   ├── 0125_valid_palindrome.py
 │   ├── 0205_isomorphic_strings.py
 │   ├── 0242_valid_anagram.py
 │   ├── 0344_reverse_string.py
+│   ├── 0345_reverse_vowels_of_a_string.py
 │   ├── 0387_first_unique_character_in_a_string.py
 │   ├── 0392_is_subsequence.py
 │   ├── 0424_longest_repeating_character_replacement.py
@@ -114,25 +117,25 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   46   |
+|    Easy    |   49   |
 |   Medium   |   17   |
 |    Hard    |   1    |
-| **Total**  | **64** |
+| **Total**  | **67** |
 
 ### Topic Coverage
 
 | Topic               | Solved | Status      |
 | ------------------- | :----: | ----------- |
-| Arrays              |   37   | In progress |
-| Strings             |   18   | In progress |
+| Arrays              |   38   | In progress |
+| Strings             |   20   | In progress |
 | Math                |   5    | In progress |
 | Stack               |   3    | In progress |
-| Hashing             |   8    | In progress |
-| Two Pointers        |   11   | In progress |
+| Hashing             |   9    | In progress |
+| Two Pointers        |   12   | In progress |
 | Sliding Window      |   9    | In progress |
 | Prefix Sum          |   7    | In progress |
 | Binary Search       |   7    | In progress |
@@ -144,7 +147,7 @@ Last updated: 2026-12-29
 | Greedy              |   0    | Planned     |
 | Dynamic Programming |   0    | Planned     |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (64 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, and BinarySearch count files by folder (67 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 Prefix Sum tracks explicit running-sum solutions: 303, 525, 560, 724, 974, 1480, and 1732. Prefix/suffix products (238) and the mathematical identity solution (2485) are excluded.
 
