@@ -56,6 +56,8 @@ LeetCode-Daily/
 │   └── ...
 ├── BinarySearch/
 │   └── 0278_first_bad_version.py
+├── DynamicProgramming/
+│   └── 0070_climbing_stairs.py
 ├── Math/
 │   ├── 0009_palindrome_number.py
 │   ├── 0069_sqrtx.py
@@ -117,14 +119,14 @@ class Solution:
 
 ## Progress
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|    Easy    |   49   |
+|    Easy    |   50   |
 |   Medium   |   17   |
 |    Hard    |   1    |
-| **Total**  | **67** |
+| **Total**  | **68** |
 
 ### Topic Coverage
 
@@ -145,9 +147,9 @@ Last updated: 2026-12-30
 | Graphs              |   0    | Planned     |
 | Backtracking        |   0    | Planned     |
 | Greedy              |   0    | Planned     |
-| Dynamic Programming |   0    | Planned     |
+| Dynamic Programming |   1    | In progress |
 
-Arrays, Strings, Math, Stack, and BinarySearch count files by folder (67 files total). BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
+Arrays, Strings, Math, Stack, BinarySearch, and DynamicProgramming count files by folder (68 files total). Dynamic Programming counts the 1 file in DynamicProgramming/. BinarySearch contains 1 file; the Binary Search row tracks the pattern across all folders. Hashing, Two Pointers, Sliding Window, Prefix Sum, and Binary Search count solutions using those primary patterns and overlap with folder counts; do not add these pattern counts to the total. Other planned entries are not yet tracked as pattern counts.
 
 Prefix Sum tracks explicit running-sum solutions: 303, 525, 560, 724, 974, 1480, and 1732. Prefix/suffix products (238) and the mathematical identity solution (2485) are excluded.
 
